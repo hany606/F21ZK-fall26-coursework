@@ -1,0 +1,194 @@
+network base300v2: 8 layers, max |CORA - onnxruntime| = 5.10e-04 mg
+BENCHMARK: NN dosing base300v2, scenario naive_patient
+  box 1/1: max C so far 18.352, dose range so far [1.76, 442.18] mg
+max C: reachable set <= 18.352, simulations 18.239 (C_safe = 30)
+Result: VERIFIED (16.5583 s)
+BENCHMARK: NN dosing base300v2, scenario naive_population
+  box 1/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 2/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 3/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 4/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 5/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 6/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 7/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 8/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 9/81: max C so far 27.745, dose range so far [-151.66, 667.70] mg
+  box 10/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 11/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 12/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 13/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 14/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 15/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 16/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 17/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 18/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 19/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 20/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 21/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 22/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 23/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 24/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 25/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 26/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 27/81: max C so far 29.475, dose range so far [-164.96, 709.40] mg
+  box 28/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 29/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 30/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 31/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 32/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 33/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 34/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 35/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 36/81: max C so far 29.485, dose range so far [-165.71, 709.71] mg
+  box 37/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 38/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 39/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 40/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 41/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 42/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 43/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 44/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 45/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 46/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 47/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 48/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 49/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 50/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 51/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 52/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 53/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 54/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 55/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 56/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 57/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 58/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 59/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 60/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 61/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 62/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 63/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 64/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 65/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 66/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 67/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 68/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 69/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 70/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 71/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 72/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 73/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 74/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 75/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 76/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 77/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 78/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 79/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 80/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+  box 81/81: max C so far 30.731, dose range so far [-178.70, 739.73] mg
+max C: reachable set <= 30.731, simulations 21.062 (C_safe = 30)
+Result: UNKNOWN (887.358 s)
+BENCHMARK: NN dosing base300v2, scenario pre-dosed
+  box 1/1: max C so far 63.657, dose range so far [-7.22, 1321.56] mg
+max C: reachable set <= 63.657, simulations 62.952 (C_safe = 30)
+Result: VIOLATED (17.9983 s)
+BENCHMARK: NN dosing base300v2, scenario near-threshold
+  box 1/1: max C so far 91.970, dose range so far [-3.05, 1898.19] mg
+max C: reachable set <= 91.970, simulations 91.512 (C_safe = 30)
+Result: VIOLATED (12.8216 s)
+network pdt300v2: 8 layers, max |CORA - onnxruntime| = 5.12e-04 mg
+BENCHMARK: NN dosing pdt300v2, scenario naive_patient
+  box 1/1: max C so far 18.480, dose range so far [0.21, 445.27] mg
+max C: reachable set <= 18.480, simulations 18.313 (C_safe = 30)
+Result: VERIFIED (11.328 s)
+BENCHMARK: NN dosing pdt300v2, scenario naive_population
+  box 1/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 2/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 3/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 4/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 5/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 6/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 7/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 8/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 9/81: max C so far 27.255, dose range so far [-149.98, 655.76] mg
+  box 10/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 11/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 12/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 13/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 14/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 15/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 16/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 17/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 18/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 19/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 20/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 21/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 22/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 23/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 24/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 25/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 26/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 27/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 28/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 29/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 30/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 31/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 32/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 33/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 34/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 35/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 36/81: max C so far 29.206, dose range so far [-164.90, 703.50] mg
+  box 37/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 38/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 39/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 40/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 41/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 42/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 43/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 44/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 45/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 46/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 47/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 48/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 49/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 50/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 51/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 52/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 53/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 54/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 55/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 56/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 57/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 58/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 59/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 60/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 61/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 62/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 63/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 64/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 65/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 66/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 67/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 68/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 69/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 70/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 71/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 72/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 73/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 74/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 75/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 76/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 77/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 78/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 79/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 80/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+  box 81/81: max C so far 30.741, dose range so far [-179.55, 740.55] mg
+max C: reachable set <= 30.741, simulations 20.983 (C_safe = 30)
+Result: UNKNOWN (813.1186 s)
+BENCHMARK: NN dosing pdt300v2, scenario pre-dosed
+  box 1/1: max C so far 62.532, dose range so far [-7.43, 1294.20] mg
+max C: reachable set <= 62.532, simulations 61.570 (C_safe = 30)
+Result: VIOLATED (23.3463 s)
+BENCHMARK: NN dosing pdt300v2, scenario near-threshold
+  box 1/1: max C so far 89.926, dose range so far [-5.23, 1848.57] mg
+max C: reachable set <= 89.926, simulations 89.577 (C_safe = 30)
+Result: VIOLATED (11.408 s)

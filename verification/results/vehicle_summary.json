@@ -1,0 +1,32 @@
+[
+  {
+    "network": "base_300_v2_linear.onnx",
+    "property": "property1DoseBounds",
+    "status": "counterexample"
+  },
+  {
+    "network": "base_300_v2_linear.onnx",
+    "property": "property2RecoveredLowDose",
+    "status": "counterexample"
+  },
+  {
+    "network": "base_300_v2.onnx",
+    "property": "property1DoseBounds",
+    "status": "proved"
+  },
+  {
+    "network": "base_300_v2.onnx",
+    "property": "property2RecoveredLowDose",
+    "status": "counterexample"
+  },
+  {
+    "network": "pdt_property2_v2.onnx",
+    "property": "property1DoseBounds",
+    "status": "proved"
+  },
+  {
+    "network": "pdt_property2_v2.onnx",
+    "property": "property2RecoveredLowDose",
+    "status": "counterexample"
+  }
+]

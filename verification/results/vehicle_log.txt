@@ -1,0 +1,33 @@
+$ vehicle verify --specification verification/dose_properties.vcl --network regressor:verification/models/base_300_v2_linear.onnx --property property1DoseBounds --solver Marabou
+Verifying properties:
+  property1DoseBounds [============================================] 1/1 queries
+    result: ✗ - Marabou found a counterexample
+      x: [ 5.877034412622e-7, 38.13598541233976, 11.38903277702761, 51.821629814918346, 63.438731055987404 ]
+
+$ vehicle verify --specification verification/dose_properties.vcl --network regressor:verification/models/base_300_v2_linear.onnx --property property2RecoveredLowDose --solver Marabou
+Verifying properties:
+  property2RecoveredLowDose [======================================] 1/1 queries
+    result: ✗ - Marabou found a counterexample
+      x: [ 0.390634814460611, 37.500000051208474, 11.982815733577551, 57.66064191985143, 57.22165203304371 ]
+
+$ vehicle verify --specification verification/dose_properties.vcl --network regressor:verification/models/base_300_v2.onnx --property property1DoseBounds --solver Marabou
+Verifying properties:
+  property1DoseBounds [============================================] 1/1 queries
+    result: 🗸 - Marabou proved no counterexample exists
+
+$ vehicle verify --specification verification/dose_properties.vcl --network regressor:verification/models/base_300_v2.onnx --property property2RecoveredLowDose --solver Marabou
+Verifying properties:
+  property2RecoveredLowDose [======================================] 1/1 queries
+    result: ✗ - Marabou found a counterexample
+      x: [ 0.390634814460611, 37.500000051208474, 11.982815733577551, 57.66064191985143, 57.22165203304371 ]
+
+$ vehicle verify --specification verification/dose_properties.vcl --network regressor:verification/models/pdt_property2_v2.onnx --property property1DoseBounds --solver Marabou
+Verifying properties:
+  property1DoseBounds [============================================] 1/1 queries
+    result: 🗸 - Marabou proved no counterexample exists
+
+$ vehicle verify --specification verification/dose_properties.vcl --network regressor:verification/models/pdt_property2_v2.onnx --property property2RecoveredLowDose --solver Marabou
+Verifying properties:
+  property2RecoveredLowDose [======================================] 1/1 queries
+    result: ✗ - Marabou found a counterexample
+      x: [ 0.3449229242347225, 37.500000051208474, 12.000000846308641, 80.89479487925917, 70.6979008222165 ]
